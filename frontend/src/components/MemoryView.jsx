@@ -42,9 +42,12 @@ const MemoryView = () => {
   });
 
   return (
-    <div className="flex h-full">
+    <div className="flex flex-col md:flex-row h-full">
       {/* Left Panel - Entry List */}
-      <div className="w-96 border-r border-zinc-800 flex flex-col">
+      <div className={cn(
+        'w-full md:w-96 border-b md:border-b-0 md:border-r border-zinc-800 flex flex-col',
+        selectedEntry ? 'hidden md:flex' : 'flex'
+      )}>
         {/* Header */}
         <div className="p-4 border-b border-zinc-800">
           <div className="flex items-center gap-3 mb-4">
