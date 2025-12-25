@@ -49,19 +49,19 @@ const ChatView = () => {
   return (
     <div className="flex flex-col h-full">
       {/* Chat Header */}
-      <div className="px-6 py-4 border-b border-zinc-800">
+      <div className="px-4 md:px-6 py-3 md:py-4 border-b border-zinc-800">
         <div className="flex items-center gap-3">
           <NexusIcon size={28} />
           <div>
-            <h1 className="text-lg font-mono font-bold text-zinc-100">Mission Control</h1>
-            <p className="text-zinc-500 font-mono text-xs">Autonomous Penetration Testing Interface</p>
+            <h1 className="text-base md:text-lg font-mono font-bold text-zinc-100">Mission Control</h1>
+            <p className="text-zinc-500 font-mono text-[10px] md:text-xs">Autonomous Penetration Testing Interface</p>
           </div>
         </div>
       </div>
 
       {/* Messages Area */}
-      <ScrollArea className="flex-1 p-6">
-        <div className="space-y-6 max-w-4xl mx-auto">
+      <ScrollArea className="flex-1 p-4 md:p-6">
+        <div className="space-y-4 md:space-y-6 max-w-4xl mx-auto">
           {messages.map((message) => (
             <MessageBubble 
               key={message.id} 
