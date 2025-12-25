@@ -12,7 +12,7 @@ const Dashboard = () => {
       <div className="flex flex-col items-center justify-center h-full">
         <Ghost className="w-24 h-24 text-zinc-700 mb-6" strokeWidth={1} />
         <h2 className="text-2xl font-mono text-zinc-400 mb-2">Oops, nothing to show here. Nexus is dormant.</h2>
-        <p className="text-zinc-600 font-mono text-sm">Start some missions so you can view the agent's performance metrics.</p>
+        <p className="text-zinc-600 font-mono text-sm">Start some missions so you can view the agent&apos;s performance metrics.</p>
       </div>
     );
   }
