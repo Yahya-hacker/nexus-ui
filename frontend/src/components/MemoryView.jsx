@@ -146,9 +146,17 @@ const MemoryView = () => {
       </div>
 
       {/* Right Panel - Entry Detail */}
-      <div className="flex-1 flex flex-col">
+      <div className={cn(
+        'flex-1 flex flex-col',
+        selectedEntry ? 'flex' : 'hidden md:flex'
+      )}>
         {selectedEntry ? (
-          <MemoryDetail entry={selectedEntry} typeIcons={typeIcons} typeColors={typeColors} />
+          <MemoryDetail 
+            entry={selectedEntry} 
+            typeIcons={typeIcons} 
+            typeColors={typeColors}
+            onBack={() => setSelectedEntry(null)}
+          />
         ) : (
           <div className="flex-1 flex items-center justify-center">
             <div className="text-center">
