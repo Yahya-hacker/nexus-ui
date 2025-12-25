@@ -74,26 +74,26 @@ const ChatView = () => {
       </ScrollArea>
 
       {/* Input Area */}
-      <div className="border-t border-zinc-800 p-4">
+      <div className="border-t border-zinc-800 p-3 md:p-4">
         <div className="max-w-4xl mx-auto">
           {/* Mode Selector */}
           <ModeSelector selectedMode={selectedMode} setSelectedMode={setSelectedMode} />
           
           {/* Input Container */}
-          <div className="flex items-center gap-2 bg-[#0a0a0a] border border-zinc-800 rounded-lg p-2">
+          <div className="flex items-center gap-1 md:gap-2 bg-[#0a0a0a] border border-zinc-800 rounded-lg p-2">
             {/* Left Actions */}
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-0.5 md:gap-1">
               <button 
-                className="p-2 rounded-lg hover:bg-zinc-800 transition-colors group"
+                className="p-1.5 md:p-2 rounded-lg hover:bg-zinc-800 transition-colors group"
                 title="Attach files"
               >
-                <Plus className="w-5 h-5 text-zinc-500 group-hover:text-zinc-300" />
+                <Plus className="w-4 md:w-5 h-4 md:h-5 text-zinc-500 group-hover:text-zinc-300" />
               </button>
               <button 
-                className="p-2 rounded-lg hover:bg-zinc-800 transition-colors group"
+                className="p-1.5 md:p-2 rounded-lg hover:bg-zinc-800 transition-colors group"
                 title="Manual tool call / MCP servers"
               >
-                <Wrench className="w-5 h-5 text-zinc-500 group-hover:text-zinc-300" />
+                <Wrench className="w-4 md:w-5 h-4 md:h-5 text-zinc-500 group-hover:text-zinc-300" />
               </button>
             </div>
 
@@ -104,7 +104,7 @@ const ChatView = () => {
               onChange={(e) => setInputValue(e.target.value)}
               onKeyDown={(e) => e.key === 'Enter' && handleSend()}
               placeholder="Enter target or command..."
-              className="flex-1 bg-transparent border-none outline-none text-zinc-100 font-mono text-sm placeholder:text-zinc-600 px-2"
+              className="flex-1 bg-transparent border-none outline-none text-zinc-100 font-mono text-xs md:text-sm placeholder:text-zinc-600 px-1 md:px-2"
             />
 
             {/* Send Button */}
@@ -112,13 +112,13 @@ const ChatView = () => {
               onClick={handleSend}
               disabled={!inputValue.trim()}
               className={cn(
-                'p-2 rounded-lg transition-all duration-200',
+                'p-1.5 md:p-2 rounded-lg transition-all duration-200',
                 inputValue.trim() 
                   ? 'bg-blue-600 hover:bg-blue-500 text-white' 
                   : 'bg-zinc-800 text-zinc-600 cursor-not-allowed'
               )}
             >
-              <Send className="w-5 h-5" />
+              <Send className="w-4 md:w-5 h-4 md:h-5" />
             </button>
           </div>
         </div>
