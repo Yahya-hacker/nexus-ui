@@ -170,11 +170,20 @@ const MemoryView = () => {
   );
 };
 
-const MemoryDetail = ({ entry, typeIcons, typeColors }) => {
+const MemoryDetail = ({ entry, typeIcons, typeColors, onBack }) => {
   const Icon = typeIcons[entry.type];
 
   return (
-    <div className="flex-1 p-6">
+    <div className="flex-1 p-4 md:p-6">
+      {/* Back button for mobile */}
+      <button 
+        onClick={onBack}
+        className="md:hidden flex items-center gap-2 text-zinc-400 hover:text-zinc-200 font-mono text-sm mb-4 transition-colors"
+      >
+        <ChevronRight className="w-4 h-4 rotate-180" />
+        Back to list
+      </button>
+      
       {/* Header */}
       <div className="flex items-start justify-between mb-6">
         <div className="flex items-start gap-4">
